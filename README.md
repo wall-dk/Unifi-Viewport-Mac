@@ -12,7 +12,8 @@ Multi-View for it in Protect, and the Mac shows those cameras full screen – no
 <p align="center"><img src="docs/screens/unable.png" width="640" alt="Unable to Connect screen"></p>
 
 ## Download
-**[Download the latest version](../../releases/latest)** – under *Assets*, click **JW-Viewport-macOS.zip**.
+**[Download JW-Viewport-macOS.zip](../../raw/main/JW-Viewport-macOS.zip)**
+(or from [Releases](../../releases/latest), under *Assets*).
 
 Free to use – see [LICENSE](LICENSE). The source code is not public.
 
