@@ -9,7 +9,7 @@ Multi-View for it in Protect, and the Mac shows those cameras full screen – no
 > No Ubiquiti firmware, code, logos or images are included.
 > "UniFi", "UniFi Protect" and "ViewPort" are trademarks of Ubiquiti Inc., used only to describe compatibility.
 
-<p align="center"><img src="docs/screens/unable.png" width="640" alt="Unable to Connect screen"></p>
+<p align="center"><img src="docs/social-preview.png" width="800" alt="JW Viewport – turn a Mac into a viewer for UniFi Protect"></p>
 
 ## Download
 **[Download JW-Viewport-macOS.zip](../../raw/main/JW-Viewport-macOS.zip)**
